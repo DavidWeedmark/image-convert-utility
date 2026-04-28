@@ -15,12 +15,12 @@ pip install Pillow pillow-heif
 
 ## 📂 Usage
 
-##Get Help
+## Get Help
 
 To see all available options, run:
 python jpg_convert.py -h
 
-##Basic Conversion (Default 85% Quality)
+## Basic Conversion (Default 85% Quality)
 
 type in Terminal: python jpg_convert.py [path]
 
@@ -28,10 +28,10 @@ type in Terminal: python jpg_convert.py [path]
 python jpg_convert.py ~/Documents/MySketches
 
 
-##To Adjust Quality (e.g., 60% for web/low-res)
+## To Adjust Quality (e.g., 60% for web/low-res)
 
 use -q 60 tag, eg:
 python jpg_convert.py ~/Documents/MySketches -q 60
 
-📝 Technical Notes
+## 📝 Technical Notes
 Transparency: As JPEGs do not support alpha channels, PNG transparency will be flattened.
